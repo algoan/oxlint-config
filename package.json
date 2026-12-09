@@ -1,0 +1,64 @@
+{
+  "name": "@algoan/oxlint-config",
+  "version": "0.0.0-development",
+  "description": "Algoan oxlint configuration for TypeScript projects",
+  "main": "index.js",
+  "exports": "./index.js",
+  "files": [
+    "index.js"
+  ],
+  "scripts": {
+    "test": "node test/run.js",
+    "prepare": "husky",
+    "semantic-release": "semantic-release"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/algoan/oxlint-config.git"
+  },
+  "keywords": [
+    "oxlint",
+    "oxc",
+    "algoan",
+    "nodejs",
+    "typescript",
+    "oxlint-config"
+  ],
+  "author": "Algoan",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/algoan/oxlint-config/issues"
+  },
+  "homepage": "https://github.com/algoan/oxlint-config#readme",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "peerDependencies": {
+    "oxlint": ">=1.97.0",
+    "oxlint-tsgolint": ">=7.0.2008"
+  },
+  "peerDependenciesMeta": {
+    "oxlint-tsgolint": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@amanda-mitchell/semantic-release-npm-multiple": "^3.17.0",
+    "@commitlint/config-conventional": "^21.2.2",
+    "@semantic-release/git": "^11.0.1",
+    "commitlint": "^21.2.2",
+    "cz-conventional-changelog": "^3.3.0",
+    "husky": "^9.1.7",
+    "oxlint": "1.97.0",
+    "oxlint-tsgolint": "7.0.2009",
+    "semantic-release": "^25.0.9"
+  },
+  "config": {
+    "commitizen": {
+      "path": "./node_modules/cz-conventional-changelog"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
