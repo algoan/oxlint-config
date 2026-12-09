@@ -2,7 +2,7 @@ name: Publish new release for @algoan/oxlint-config
 
 on:
   push:
-    branches: [master]
+    branches: [main]
 
 permissions:
   # Push the release commit and tag, and create the GitHub Release
