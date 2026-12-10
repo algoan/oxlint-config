@@ -4,21 +4,20 @@ on:
   push:
     branches: [main]
 
-permissions:
-  # Push the release commit and tag, and create the GitHub Release
-  contents: write
-  # semantic-release comments on released issues and pull requests
-  issues: write
-  pull-requests: write
-  # Publish to GitHub Packages
-  packages: write
-  # Mint the OIDC token used to publish to npmjs.com without a long-lived token
-  id-token: write
-
 jobs:
   publish:
     runs-on: ubuntu-latest
     name: Publish @algoan/oxlint-config to NPM
+    permissions:
+      # Push the release commit and tag, and create the GitHub Release
+      contents: write
+      # semantic-release comments on released issues and pull requests
+      issues: write
+      pull-requests: write
+      # Publish to GitHub Packages
+      packages: write
+      # Mint the OIDC token used to publish to npmjs.com without a long-lived token
+      id-token: write
     steps:
       - uses: actions/checkout@v7
         with:
@@ -27,6 +26,7 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: "26.x"
+          registry-url: "https://registry.npmjs.org"
           cache: "npm"
       - run: npm i -g npm
       - run: npm ci --legacy-peer-deps
